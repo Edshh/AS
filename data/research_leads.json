@@ -1,6 +1,12 @@
 [
   {
     "country": "UAE",
+    "headline": "Dubai-Based Developer Meraas Awards $138.9M Construction Contract For Dubai’s Nourelle Development - Forbes Middle East",
+    "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbTFhMmtTcWw3eDNLZ2RnZy04ak1IREp4SWc2QWNVcGl0X2VvTjFaeU45eTBaZmRLT3ZSeDFsTkFWQXlUMUh5U2ZUS3p3N0J3aVZfc1NOSjE4YUE2SF9GU2tOUEtnQkt0RGtnMWhxaWdpcDBzZ0dkaDNNUy12V1ZsS081aFAxOUdoS1FiQ1JDZGdheTR3SXc2MW1ibXFyOEF1ek9veUFKcXl4dw?oc=5",
+    "review_status": "needs_manual_verification"
+  },
+  {
+    "country": "UAE",
     "headline": "Dubai developer paid Trump $12.5 million while bringing data centers to the U.S. - Citizens for Responsibility and Ethics in Washington",
     "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQXF2Y0NoVkNiRkNZc2FTS2RsQ1llSHFKeHduU0NrWnNzM1AwQ0RaVUJEem94bjJDS3RIS1hvaW9jM3hUclM1dHRoZTh1eE1fb0drZjhiWlFrZlRGT3RLcExFQm9VanR0UlJjNExKWmdqbWRyLW1YY1BmNnotb2NfelE4UGkxTUo0b1B6bzFUVHJtb0Y4dWsyNDF2T1g1NmoyTkVINmV2Yi1sQjlZeUhNV3V4Y19oUjhNeURPTUxUTUcwaDMwLVh4NDIyeW9SOU5LcDV6MkhCc3pLZUlaNE01SFNoWHdNOWJncUl6TA?oc=5",
     "review_status": "needs_manual_verification"
@@ -25,12 +31,6 @@
   },
   {
     "country": "UAE",
-    "headline": "Dar Global, Trump Organization launch $700m luxury development in Qatar - Gulf Business",
-    "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPajR0aFZpZ2Z2X1pTRXI4X0NnOUU5STdNVl9scno2bGVzYTRHZktRTHNORHFLTzJzTzhtMW9ISEN3VUJLRmhycWw3eUlwa1ZLMVJZUlZ0MW1IdkZjbFhMMGxEeGduZ1B0NUQwVXM5SVF0T0FSdXZNVV9VRUtzZnVwcjkteThweWhaUTMydXpBZEhHT05CcmVNazlOeEc5TXhQVzFHYm5MT2dlNHY1TndsZWp3?oc=5",
-    "review_status": "needs_manual_verification"
-  },
-  {
-    "country": "UAE",
     "headline": "Emaar sees Dubai hotel occupancy, now at 60%, recovering within a year - Reuters",
     "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd3IwN0xlLVJJRjV6NHdhZXJkcDI5cmZQR0U3enpybHpVVk8yRVpSaHJhdTUwX3ZUcFZ5OGtCWXo2Zm9DSE5KcFFsMy1aLVppZ3FHTlNncVN5Y0VhZktDSk5sVWM1eExFSUR0SlRjN0ZTMzlLUGdyMGxXTElRNmF3QUU3YVhCNnk5NkkzNTFubDNkd1BrWXZFM3BSYlg0OU92TjlHaE1FUzlDN0JTanpWejhFbngzcmVsU21hUDZYYjJ6V1NXR0E?oc=5",
     "review_status": "needs_manual_verification"
@@ -43,20 +43,26 @@
   },
   {
     "country": "UAE",
-    "headline": "Dar Global Capital Partners Eyes Dubai Real Estate Fund - https://megaproject.com/",
-    "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS2hyejBhSU40ejhKLUxkbW1VMkdSNUQ3bzZBVzVoYlNIRnBjSE1fNlV2MU5xbWxnTEN3M0EzWVpzbmUwMExlUmpkbjh1RDFGY2FNVUF2WEpLNHUweDBDMnd5T0FxWVBtWENKaHNYYWEtYVZ5ZFN0Q3lka0o0ck41R3RZZHVZTjhwajZDd0tmdUEwZ0gzRVpYZE9n?oc=5",
-    "review_status": "needs_manual_verification"
-  },
-  {
-    "country": "UAE",
     "headline": "Dubai highlights Top 10 real estate developers driving growth in 2026 - AZ Big Media",
     "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdGVVcUFuTXRrMTgySzdXYURSeUZJWGpsWVVkbDNFWnFQYUk4dHNudS1IY3BuelItZFRvZGtfMlljaGlEblpyOTc2blZuQV85anctMHl2YlZoeDBqd19uMllCUHlaYUZkMnFJVkZVOXgyVy1uMlJtZlI4ZVdNUF9OVWpqRkM5a0htQ3lqbU5MMEJ0Uy1jTnBJRjY5eFg5QQ?oc=5",
     "review_status": "needs_manual_verification"
   },
   {
     "country": "UAE",
-    "headline": "Dubai Names Top 10 Real Estate Developers in 2026 - RESIDENT™ | A Luxury Lifestyle Magazine",
-    "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaXNpbDRITWttM3o3RkJJQ3JZem5Rc1Z6VS1sUWxqQUVPUVJMN2prVFFtNnJZYjBvQzhjSmRTNjNSRG5raWdNbFItc3hBUWp6bHNZRGJlWWFRWjhrZnBjcDRhc19aR3FUN0YwRVNvZjZPRDhoWnZ5QzdVUjRBLWtjTjNfX0Y4WU0wQ05lME5tUWE3ckJ3QnJNaXZfN1g?oc=5",
+    "headline": "Are Dubai’s World Islands making a comeback? Samana thinks so, betting big with a Dhs4bn development - Gulf Business",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRWlRbzdQQnBRQWQwVXpGLUlyNzFobGhwYUhBSjV3UkxYTDk4b005Q1hPVVlmUlEyNTIwWEx4aEk1QnlCVkV2NGZKZFBzZlpxWnl0RHZ1eW1ZdnJUTHp0WndNaGROdEJJTG56SHh6d3BmLVlDOG9JNlVSZndwRXBmYktzc2YtWm9f?oc=5",
+    "review_status": "needs_manual_verification"
+  },
+  {
+    "country": "UAE",
+    "headline": "Dar Global Capital Partners Eyes Dubai Real Estate Fund - https://megaproject.com/",
+    "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS2hyejBhSU40ejhKLUxkbW1VMkdSNUQ3bzZBVzVoYlNIRnBjSE1fNlV2MU5xbWxnTEN3M0EzWVpzbmUwMExlUmpkbjh1RDFGY2FNVUF2WEpLNHUweDBDMnd5T0FxWVBtWENKaHNYYWEtYVZ5ZFN0Q3lka0o0ck41R3RZZHVZTjhwajZDd0tmdUEwZ0gzRVpYZE9n?oc=5",
+    "review_status": "needs_manual_verification"
+  },
+  {
+    "country": "Saudi Arabia",
+    "headline": "Asas Mkeen develops SAR 1.2 billion real estate project in New Murabba - jawlah.co",
+    "source_url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBDcnNMNjRTWmRqT01EcXV1N0lyQVk5dnVVejYtWVI3RGM5ekJTMFRuSFYxai0xdDRKRVNobXV4VQ?oc=5",
     "review_status": "needs_manual_verification"
   },
   {
@@ -73,38 +79,32 @@
   },
   {
     "country": "Saudi Arabia",
+    "headline": "Saudi real estate companies see profit decline as competition intensifies - https://internationalfinance.com/",
+    "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdjZQaEZtdUFXaHlOVHF6TkpfcHpVWUJ4WHlPWHFZTXV5QUVUcGI0SjlnN3EyQnhrWnNRUmk0XzQxTHpMTnNjcG13WGYxVjVsQTh1bmFtNlpyRGtraXB4Ukxzd1ZyMEJXd2Mxb1hWYW5UMUpGc1ZUcklsMkdOUFp5ZmVwSy00QXNidlpSRUZ5cmcyVXpsOVVsMXc4RzNYTV82NmpjM2swbWRUaTNObDFLNWtWZVNwX0NSbnZN?oc=5",
+    "review_status": "needs_manual_verification"
+  },
+  {
+    "country": "Saudi Arabia",
     "headline": "'Al-Marasem'.. Saudi Expertise Contributing to City Development and Projects Garnering International Recognition - Columbia Daily Tribune",
     "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMjBGVC1SX2VXcUdrcFVTUkN2UlVnNU5UZmR6YXhzVXRfSl8wS3BiRHpJZlVaQVhyNlM1dzViQzlSOUlJWnZCVTRyTDYyNG1kOW42aFM2T0ZGeWtOal93ZjBwRE13UlFWYnNRYVh4cWhSa0prZV9rTWFtU2tHWXBKRGJlSXJCMTJZdkptb0JUWnhoSEw2QnRDNDJ4dGJZZHFkb1h2WmlUd1VjWWdxMGJhcDNoWl8zZGgtMWtOeTl5YzZiOTFRdHotN0g5XzdodnhlZEtTNWFta3JqZDhpWWFVQU1makdsRUxkRUFzdHZXSWtwX1dTOEp2Qks0eW8?oc=5",
     "review_status": "needs_manual_verification"
   },
   {
     "country": "Saudi Arabia",
-    "headline": "Emrina Prepares to Enter a New Era in Saudi Arabia's Real Estate Market with Bayt Al Maqam - Yahoo Finance",
-    "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPek13anROWGI2d1VWUXhfYmdyQ1ktamZhZ1NzVVdZQ3dpTzRNNkVjejc4N09FQVI1U3VBV0hJUWdlTWJkcDZuN0VKNjZ4Y0twckpoQTMtWVJVNjNablAwdGFmMEtqZVcwUmkxcDlkci1BUnE5XzZlQU1SREQwV242dzhJRUNNbFI3TlprdUlZa2gwdVNBd0xjQw?oc=5",
+    "headline": "Emrina Prepares to Enter a New Era in Saudi Arabia’s Real Estate Market with Bayt Al Maqam - Fortune",
+    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNXzRVYzNuNW9tUURPRHZzVFh6WkQ3dFlLb1ViMlJMUTdfNjJ4YTVVOVBCTHlyaFQ1UjZCdlJvMWpUd3pjQlNtb2FEUFZ2NFBfcVVEYVF2WGY1NnZWTl84TlBqUDM4UkxKdFFjWkl6LS1ub25hbS1pRmFMM3ZLSnJmeGs2eWNLNnQ3dkcxSlZJcVFCRFhZOXpN?oc=5",
     "review_status": "needs_manual_verification"
   },
   {
     "country": "Saudi Arabia",
-    "headline": "DAR GLOBAL EXPANDS SAUDI ARABIA PORTFOLIO WITH NEW JEDDAH DEVELOPMENT VALUED AT SAR 1 BILLION - TradingView",
-    "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOODdxcHBYRW5XSHhYX1E1NVdfV01KOFFjeDdvbERJcXRCUUtfOElvdHUtYzNvcEJLS3g0bnNHVDcwbTdTQ1RRX1hNUFZXZzlaMFd0TDJ5cG5Ka3NYNnVCbGVINFFtZ0tNSzRIYTMzbFNwQXpmQVdPd1JHLWxTVHRITnJLLU9MX0lId3NZa3JQMFVldTREcUpJbHRFWkZacWFPVzNBa18wUWQyYmxpaml3dHBIUy0xUVk2d0o4TFozTVFVSmd0ZGgwb1M3eWxrUC1uZGhBTjI0ZlEwY3lmalUzMmNsVzJhaFFFUnc?oc=5",
+    "headline": "Saudi Arabia to introduce 15% minimum tax on multinational companies from January 2027 - Gulf Business",
+    "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcjZGa0pra1loWVlKekwyYURyUU9seFQtS05oNDZ3YUNiTlFZeUlaN1g5Z2FVeDIyNDAtUi1POGt6aHEtWEN5Tl9QX3NLRzF1UlJSQUNNblFSNkRFN0FUc0k1NDJST2ctRGUtcnlrVVBtc0NVM0dGOVdkZEhQWHdGR09MbVBtV19mZ2gxbjNZREh0OVBfeGZ0dm1HRVFLbkV2TWtvWHdPamZzOWJpVnlYS1JXVWNubC0tZmp5TDgyZmltbjZkQXJScg?oc=5",
     "review_status": "needs_manual_verification"
   },
   {
     "country": "Saudi Arabia",
-    "headline": "Dar Global plans $267m mixed-use project in Jeddah - Arab News",
-    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ1M4SmpOOFBXYk14OFVDSnZJcERFajJ1VVhFbUotc1hLSFhBVEw4c3NsemJaSE40Y0o5UlN1NjZwN0diaDc4emtWR3BQX1NtZTFFdmo2V2xYcnNLZGE3aGlLSHdORWRocXZKa2h6OGZock9pMTQ4QWR1ckVnUTVUTE9jLWlZdDRTbTdnUFdIenJVWlZHbUE?oc=5",
-    "review_status": "needs_manual_verification"
-  },
-  {
-    "country": "Saudi Arabia",
-    "headline": "Saudi Arabia shakes up flagship real estate project - Financial Times",
-    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcl9OOEpWZ3JodU5KbE9zWl8yeWt4QTJqT216TXE1aFVEOFU5RkNsc3RjNFNUS2tkdUdpNXg3V2xJWU1hRExpaHlMWWprLWtzZ0xDajlFX1BXRXYzV0dhV2RDVzJGaERRamZSWWc0ZV9YbnpjZDZWd3hzNlk4X1VJMFZkZEY?oc=5",
-    "review_status": "needs_manual_verification"
-  },
-  {
-    "country": "Saudi Arabia",
-    "headline": "Arada Enters Saudi Arabia With AED49bn Land Bank - megaproject.com",
-    "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcFczWFJDamZjVUtJUS16Q3FEQmRpcDliR1BSYTJTVmpWS2FiU3Roc1EyR0Jubzc1T2diM2dZZGdISjF6bEpGTXBHcVNLeEdXUEEzUFFKWEN5cmxIdWgtdzhkNU9wT3g5U1NLOWY4eXRleWtwd3c1RkZyUzNWMmlPaXg0bUxyRWxSTTBMbWhpX3U?oc=5",
+    "headline": "The Helicopter Company Signs MoU for Helipad at The Curves Tower - وكالة الأنباء السعودية",
+    "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBIRml0Ti0tdnFtQ2gxUmw1emk1T0F2bmo0bE81RllUQmRSZFh3NUxNWXRtSWZpZTNGSHZTOHJCQW1IOXdjYnAtNWV3?oc=5",
     "review_status": "needs_manual_verification"
   },
   {
@@ -115,20 +115,14 @@
   },
   {
     "country": "Saudi Arabia",
-    "headline": "Saudi Arabia to introduce 15% minimum tax on multinational companies from January 2027 - Gulf Business",
-    "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcjZGa0pra1loWVlKekwyYURyUU9seFQtS05oNDZ3YUNiTlFZeUlaN1g5Z2FVeDIyNDAtUi1POGt6aHEtWEN5Tl9QX3NLRzF1UlJSQUNNblFSNkRFN0FUc0k1NDJST2ctRGUtcnlrVVBtc0NVM0dGOVdkZEhQWHdGR09MbVBtV19mZ2gxbjNZREh0OVBfeGZ0dm1HRVFLbkV2TWtvWHdPamZzOWJpVnlYS1JXVWNubC0tZmp5TDgyZmltbjZkQXJScg?oc=5",
+    "headline": "Saudi Arabia shakes up flagship real estate project - Financial Times",
+    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcl9OOEpWZ3JodU5KbE9zWl8yeWt4QTJqT216TXE1aFVEOFU5RkNsc3RjNFNUS2tkdUdpNXg3V2xJWU1hRExpaHlMWWprLWtzZ0xDajlFX1BXRXYzV0dhV2RDVzJGaERRamZSWWc0ZV9YbnpjZDZWd3hzNlk4X1VJMFZkZEY?oc=5",
     "review_status": "needs_manual_verification"
   },
   {
     "country": "USA",
-    "headline": "The Southern Homes Real Estate Team Returns to Southern Homes Realty, LLC, the Brokerage - The Courier-Journal",
-    "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUThtYUNhT1d1c1VYRndnTGhHVUpvYWFabm9XVUF3T2RxUUpleFg0RnhoQVQ0WWVQWFFWYkRLamZNU0NTMmRlcy00ZU9jZEVoWEwxWGk0UE9vNmZiTlR5dnE3ZXB2RVRDUV9vckkzbUpqb3RXWVVJZXQ1dUFFQjZrUTB1amE0dEF2bGlKbFowUU5TVlRiSW1ldnR2ZllBbkozWjZIVkF0X05rdnVpVFduYkNzbEhJMTRyTm9JamF4Z1NSMm8tM2RQdGFEYnVTcVpjYW5kdUU0bzZrVVZaUW13?oc=5",
-    "review_status": "needs_manual_verification"
-  },
-  {
-    "country": "USA",
-    "headline": "Austin Flex-Industrial Leader Roesinger Commercial Real Estate Secures New Austin HQ for National Media Company - The Detroit News",
-    "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPem85TWxnaWFGQW9waXZOUWRzVDRoQ25zQUNrTWlNdW1WSTVvXy1kOGFlMk9jSkRwSTF4WHJ6M2Y1aGw2bFBYSHNsSWFKdVlGV1VXMWFjdHZNaXFuMkJZNEFNZklhckpzbTZxcVJ0OHBvd0hSX0RmVzVXYzRsN3ZfYzYwS2ZVdGlOV0t3ZlFDYUZ0SEI3OEFGVjh3bWN2NmFZaG1fNmthdnZfbUpMbjdiR3ZoX3h4RVhGbU54MEFDQjlfSndxVTZSV0NpZTZmZFhna2FkbVYwMFkxODhDN3hLUG9EdXluUk5LYzMtU3ZfV05YRU5YNHBNY3J2aw?oc=5",
+    "headline": "11 Real Estate Companies to Know - Built In",
+    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tX3ZQRTJEVWhub2JVYTNEV0JLTTZvb3hGVHBFTThUZGV4bHNxcEpGaWE1T3JhNnhERFVYQWFBaGk5SXZHNVUxMkJYLWFRSFA2VGphWDlHancxS3diWGNvWDFaQWs?oc=5",
     "review_status": "needs_manual_verification"
   },
   {
@@ -139,14 +133,20 @@
   },
   {
     "country": "USA",
+    "headline": "Brokerage umbrellas: Several D-FW real estate brands have joined larger firms - Dallas News",
+    "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGl2SzhsaGpJczkzSWpXRzNRRF9LZjBpeXFjU2dPeW9JRGVfbHQxS0RQOTNXaXNhY3dtdXJPazNMY1dsQ1laR1pWc3lyQVhfX2pxcEtBTnRDb3loUkZCZGlueUdCenVDTnlNY0h2Q3p2WWVkTHlQQ1kzdE1faERGOW1Bd0JEM0FMc1JIc1dTcnY0U01YdXlkRjJyUVBwMzhDNHB2UV82SU9NWXphMmowcGxlWTNWTXhi?oc=5",
+    "review_status": "needs_manual_verification"
+  },
+  {
+    "country": "USA",
     "headline": "This Pennsylvania Real Estate Brokerage Is Doubling Down for the Changing Market - Morningstar",
     "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZmhPYWdzempHUUx1dXk2bFZSdWJfQW5qYTlTX3Z0UFUyNHpic2tfakFfS2JFN2xCR1M2X2NPaDE0MkJaa1pCNVphV3Y1NlNPSlRIQzdFOWZLd3o3eHNKSDQ5ZFNiVjJTSklSX2Y4WTd2UXY4QmVVWWhYYnAteHA3dnFFRjVIeV9BQXhqM1dmYjZZd1pwMHpzZmxxRGhFN1I3ZkFWaXp0Uy1tSVBJczhETktWS1VUM1AxOEUxZ185T1NUTzRCTGhUVEV4QmF2Sk0zZjk0cTNIYUI?oc=5",
     "review_status": "needs_manual_verification"
   },
   {
     "country": "USA",
-    "headline": "Five Real Estate Agents Across the USA Recognized for Local Expertise and Client Service - markets.businessinsider.com",
-    "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOXNuRjNDSjdRU3BrTWpDRW1ETTBHcUg3N3V6eUFPSmpvcFItZGRRR3hZU1NRZ09oVWRYZU9rWERtd29Xem41NGtFaGdfdUowdy1rR1JmZFYyc2lNMU5CRDhLR2NCbXFIcGZ6bG5XTFAxdnljRXNOd2hUUWVfQ1k5cTk0Ni1yWTVWRVBFaG9EdEhKTm5aSUFORy1IN0lLUDAySWpXUTVITVdGWkVUbFVrTkNmZmhTYzVYWF9yYlFWRWVGNE9paFBaY18wdWotYi14cEZ0TGVyZXZIa0dpUFlLNg?oc=5",
+    "headline": "Five Real Estate Agents Across the USA Recognized for Local Expertise and Client Service - TechBullion",
+    "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1lXSk9INTVhZ2p0NXRLZml1czRwdExkS3JtYk1qQmpNQnhUX1pIR0pUb001c1JWdm90bll4X0NTeXV6QVEyUDh2VG5pMUctdTdMcTR3cUVoVGZKQ29BT2Y2ZmtBMTdueHRoNUdJWFJYd2pGUVFVOVQweFZhZlVOY3A2TC1aSUd4MWZSeTJTc1hzbVp2N2xxV1ZMUlhPeERmeXExelhIdzA1SjdfQ0hKN0t2VQ?oc=5",
     "review_status": "needs_manual_verification"
   },
   {
@@ -169,14 +169,14 @@
   },
   {
     "country": "USA",
-    "headline": "The 37 Top L.A. Real Estate Brokers of 2026 - The Hollywood Reporter",
-    "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSFM5ZVAwYWVKN1F1T0JKMUtsaDkyS25SU2RwSVRaOVFEMi1QZGI2S0NxOEZWN2t4QmpZWVFfNGQ3bllMUHdSMGFpemxDTGs2Z3ZfbmtlRmswUklxemhaZ0FGR3c2Z2ZrMWw2VDdEbDRwQW9lOXVacldfa1Nra3hlZnE3YW03dVZfVkFCU0ZtMWttVGNZRzlNV0ZaOGQtYms4WUZfS2VJRUhuYU5p?oc=5",
+    "headline": "Christie’s International Real Estate expands in N.J. with company-owned brokerage, independently owned affiliate - ROI-NJ",
+    "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNeDRsUUFWcUFXM2lyMmNSUjhVZFlfVnJWTGswWnJVWFc0WVE2aUJGYTlMdHFnNG4wWlR5RmJPNzdHaDhXOFZfS1c3VzQ3ci1KUmtLYU9WVlFwZnZud0o1LTRfX2tfTGRUZkRvazMzejJzSlZXcF9Icl9qMDRIMzZXUHB6ZnJLSm1GVXcteWFGUWd3ZFYxRTBQWkVDNVpHUDRfcHZDY3JwRnJYYzRTY3JMTTBUY1ZTT2kyUm5LcDNBQ0YzYzRTRndkZnNSWV9YY0laMFljWVpOQTFPRWJXd0F2Q2JtNVluM3N3NEt1ejU1YkdFWWNLeE4xa3J2enY?oc=5",
     "review_status": "needs_manual_verification"
   },
   {
     "country": "USA",
-    "headline": "Orlando Real Estate Broker Bent Danholm Wins 2026 Goody Business Book Award for The Architecture of Demand - USA Today",
-    "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVFlKbHF0NmpXSXp3dWxZcC1iRjJ2Vl9yVEVlTGg5X1AydG95Vl9wangxYmI2VnFUZGQ5U3hiNzRuem5fUmF6cy1KM0o2UkVONnktcHhNNUNvbjZYc2Q0UXRtUTJ6SFZ2SmVqaVV1czZiUUF5Z1FIR1pjQlZIUGpmbURlNXp2MVZhbm96QnVOSUt0UENNZVA4ZUF3cmh3LXZZdXhoNm9XdDl0TDhtc2cyV3F3YTZ5anFkTWNKRjNwdldwZ0NqQmwwZFJfeW9pVmdnUXpOWUJqLUFWOEh5YUhFLXZoNkxUaFRQUkN0S3lFYw?oc=5",
+    "headline": "The 37 Top L.A. Real Estate Brokers of 2026 - The Hollywood Reporter",
+    "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSFM5ZVAwYWVKN1F1T0JKMUtsaDkyS25SU2RwSVRaOVFEMi1QZGI2S0NxOEZWN2t4QmpZWVFfNGQ3bllMUHdSMGFpemxDTGs2Z3ZfbmtlRmswUklxemhaZ0FGR3c2Z2ZrMWw2VDdEbDRwQW9lOXVacldfa1Nra3hlZnE3YW03dVZfVkFCU0ZtMWttVGNZRzlNV0ZaOGQtYms4WUZfS2VJRUhuYU5p?oc=5",
     "review_status": "needs_manual_verification"
   }
 ]
