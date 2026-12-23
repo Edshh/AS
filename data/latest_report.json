@@ -1,17 +1,8 @@
 {
-  "run_utc": "2026-12-22T22:32:19.732864+00:00",
+  "run_utc": "2026-12-23T12:44:56.373423+00:00",
   "companies_in_review": 0,
   "approved_to_contact": 0,
-  "research_leads_found": 10,
-  "research_errors": [
-    {
-      "country": "UAE",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "country": "Saudi Arabia",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "research_leads_found": 30,
+  "research_errors": [],
   "note": "RSS headlines are unverified research leads, not confirmed companies. No messages sent or listings published."
 }
